@@ -19,7 +19,7 @@ insignificant parts of the output. `!` means send a line (command), `?` is
 expected output regexp match, and `???` is expected output exact match. Pretty
 simple.
 
-![An example](https://github.com/andreygrechin/lux-colorizer/raw/main/assets/images/example-color.png)
+![An example](https://github.com/agrechin/lux-colorizer/raw/main/assets/images/example-color.png)
 
 An example above does some basic tricks:
 
@@ -40,14 +40,14 @@ To run a test case:
 lux example1.lux
 ```
 
-![Example of success](https://github.com/andreygrechin/lux-colorizer/raw/main/assets/images/success.png)
+![Example of success](https://github.com/agrechin/lux-colorizer/raw/main/assets/images/success.png)
 
 `Lux` shows a progress report during tests run on stdout. In case of any
 unexpected results, the test will fail, showing a brief explanation of what was
 sent and what was received from the device under test. More detailed log files
 will be available for further troubleshooting.
 
-![Example of fail](https://github.com/andreygrechin/lux-colorizer/raw/main/assets/images/fail.png)
+![Example of fail](https://github.com/agrechin/lux-colorizer/raw/main/assets/images/fail.png)
 
 For more on `Lux` features, like regular expressions support, switching between
 multiple concurrent sessions, extensive logging, post mortem analysis,

@@ -49,14 +49,14 @@
             }
         ]
     },
-    "qna": "https://github.com/andreygrechin/lux-colorizer/issues",
+    "qna": "https://github.com/agrechin/lux-colorizer/issues",
     "icon": "assets/images/icon256x256.png",
     "bugs": {
-        "url": "https://github.com/andreygrechin/lux-colorizer/issues"
+        "url": "https://github.com/agrechin/lux-colorizer/issues"
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/andreygrechin/lux-colorizer.git"
+        "url": "https://github.com/agrechin/lux-colorizer.git"
     },
-    "homepage": "https://github.com/andreygrechin/lux-colorizer/"
+    "homepage": "https://github.com/agrechin/lux-colorizer/"
 }
