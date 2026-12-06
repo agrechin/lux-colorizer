@@ -10,9 +10,9 @@ developing new services for Cisco NSO, CI/CD pipeline testing, troubleshooting,
 etc. It is well known for test automation for developing Cisco Network Service
 Orchestrator (NSO) with 4500 test cases per run.
 
-![An example using Monakai color theme](https://github.com/andreygrechin/lux-colorizer/raw/main/assets/images/example-animated.gif)
+![An example using Monakai color theme](https://github.com/agrechin/lux-colorizer/raw/main/assets/images/example-animated.gif)
 
-Some explanations "Why `Lux`" can be found [here](https://github.com/andreygrechin/lux-colorizer/blob/main/USECASE.md).
+Some explanations "Why `Lux`" can be found [here](https://github.com/agrechin/lux-colorizer/blob/main/USECASE.md).
 
 For more on `Lux` features, please check
 [the official documentation](https://github.com/hawk/lux/blob/master/doc/lux.md).
