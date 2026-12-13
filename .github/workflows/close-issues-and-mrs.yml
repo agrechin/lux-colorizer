@@ -14,4 +14,4 @@ jobs:
       contents: write # only for delete-branch option
       issues: write
       pull-requests: write
-    uses: agrechin/github-actions/.github/workflows/close-issues-and-mrs.yml@d0c5d49d5677c1a2051a71f4a543abe3e36c106a # v1.3.0
+    uses: agrechin/github-actions/.github/workflows/close-issues-and-mrs.yml@3cdf0795f6f931feca3d5982edbf0765dd570eeb # v1.3.0
